@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Para o Meu Amor King 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff4b5c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="King 💕">
+  <link rel="icon" href="https://i.imgur.com/tY7t1lL.png" type="image/png">
+  <link rel="apple-touch-icon" href="https://i.imgur.com/tY7t1lL.png">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      text-align: center;
+      color: #fff;
+    }
+    .container {
+      padding: 50px 20px;
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    p {
+      font-size: 1.5em;
+      margin: 20px 0;
+    }
+    .heart-animated {
+      position: relative;
+      width: 120px;
+      height: 110px;
+      background: #ff4b5c;
+      margin: 40px auto;
+      transform: rotate(-45deg);
+      animation: beat 1s infinite;
+      border-radius: 50% 50% 0 0;
+    }
+    .heart-animated::before,
+    .heart-animated::after {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 110px;
+      background: #ff4b5c;
+      border-radius: 50%;
+    }
+    .heart-animated::before {
+      top: -55px;
+      left: 0;
+    }
+    .heart-animated::after {
+      left: 55px;
+      top: 0;
+    }
+    @keyframes beat {
+      0%, 100% { transform: rotate(-45deg) scale(1); }
+      50% { transform: rotate(-45deg) scale(1.2); }
+    }
+    .heart-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(45deg);
+      font-size: 1.8em;
+      font-weight: bold;
+      color: #fff;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 30px;
+      background: #ff4b5c;
+      color: white;
+      text-decoration: none;
+      font-size: 1.2em;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e63946;
+    }
+    .music {
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Para você, King 💕</h1>
+    <p>Desde que você entrou na minha vida, tudo ficou mais bonito.<br>
+    Você é o meu sorriso favorito, meu abraço preferido, minha pessoa especial.</p>
+    <div class="heart-animated">
+      <div class="heart-text">S+K</div>
+    </div>
+    <p>King, eu tenho uma pergunta muito importante... <br>
+    Quer namorar comigo? 💍✨</p>
+    <a href="https://wa.me/5511978033580" class="btn">Clique aqui, meu amor 💌</a>
+    <div class="music">
+      <h2>Nossa música 🎶</h2>
+      <iframe width="300" height="150" src="https://www.youtube.com/embed/7B0n7pFbm3g?autoplay=1&loop=1&playlist=7B0n7pFbm3g" 
+      frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+  </div>
+</body>
+</html>
